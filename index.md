@@ -5,10 +5,11 @@
 ## 章节
 
 - **转型叙事**——业务版图与转型主线：[量潮业务版图](intro/index.md)
-- **量潮科技管理**——管理后台与咨询服务：[量潮管理后台](qtadmin/index.md)、[量潮咨询](qtconsult/index.md)
+- **量潮科技管理**——管理后台：[量潮管理后台](qtadmin/index.md)
 - **量潮数据**——招牌业务：[量潮数据](qtdata/index.md)
 - **量潮课堂**——人才供给与教育：[量潮课堂](qtclass/index.md)
 - **量潮云**——生产基础设施：[量潮云](qtcloud/index.md)
+- **量潮咨询**——咨询服务：[量潮咨询](qtconsult/index.md)
 
 ## 从哪读起
 
