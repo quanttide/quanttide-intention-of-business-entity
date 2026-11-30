@@ -7,6 +7,10 @@
 - qtclass 按公测现状对齐：public 申请改交成品（按第 1 课交成品，成品即凭据）；招聘口径按「招聘不是业务」改写——index 整合节结论与同构条、growth 免费即投资两处、self-learning-platform「招聘和培训都是功能」；product 补「任务的库存与货架」分家；standardized-units 补首个落地例（试用任务结构化字段）
 
 ### Added
+
+- qtclass/market.md：市场意图——定价数量与深度两维、对团队大考（深度优先、数量补漏斗）、课堂社区启动做给基地看；nav 注册
+
+### Added
 - intro/standardized-units.md：标准化交付单元意图——中央厨房与预制菜、按行业习惯装箱（课程/产品/配方/解决方案）、验收随单元走、公测反馈回流
 - qtclass/learner-tiers.md：学员四等级分层（D/C/B/A）、优惠围绕在学/在反馈/在帮助、反馈机制平台化
 

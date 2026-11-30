@@ -45,6 +45,7 @@ project:
         - file: qtclass/learner-tiers.md
         - file: qtclass/business.md
         - file: qtclass/public.md
+        - file: qtclass/market.md
     - title: 量潮云
       children:
         - file: qtcloud/index.md
