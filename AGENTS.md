@@ -17,6 +17,8 @@
 - 总述：intro
 - 公司级：qtadmin、qtconsult、qtdata、qtclass、qtcloud
 
+**主题目录内按业务单元组织**：一个业务单元一篇（如 qtclass 的 `production-internship.md`、`vibe-coding.md`），`index.md` 只留总纲；不按治理方面拆篇（产品、增长、商业、市场等），空篇不占位。
+
 归属规则：领域级意图归 `domains/quanttide-*` 仓库的 `data/intention/`；公司编排级意图（版图、跨领域总纲、活跃业务线）留本库。失去活性的意图归档至 `data/archive/intention/`，不直接删除。
 
 ## 工作流程

@@ -38,14 +38,6 @@ project:
     - title: 量潮课堂
       children:
         - file: qtclass/index.md
-        - file: qtclass/product.md
-        - file: qtclass/self-learning-platform.md
-        - file: qtclass/curriculum.md
-        - file: qtclass/growth.md
-        - file: qtclass/learner-tiers.md
-        - file: qtclass/business.md
-        - file: qtclass/public.md
-        - file: qtclass/market.md
         - file: qtclass/production-internship.md
         - file: qtclass/vibe-coding.md
     - title: 量潮云
