@@ -24,7 +24,6 @@
 - qtdata/product 新增「纠结已解：拆成数据配方」；qtdata/growth 补公测冷启动；qtconsult/index 从空壳补成入口页（解决方案标准化、从代笔到主张、市场验证）
 
 ### Removed
-- `.github/workflows/deploy-oss.yml`（MyST Deploy to OSS）：停用——12-08 密钥轮换后本仓旧 AccessKey 报 403 InvalidAccessKeyId，其他子模块均无 OSS 工作流，先对齐只跑 `deploy.yml`；OSS 上线待新密钥再恢复
 - qtclass/ 八个空篇（business、curriculum、growth、learner-tiers、market、product、public、self-learning-platform）：清空后删除，主题目录改按业务单元组织——只留 index 总纲 + production-internship + vibe-coding；toc 同步，「按业务单元组织」写入 AGENTS
 - qtconsult/project/self.md（自我客户）：验证自己已不需要，公测期主场是市场验证；toc 同步，咨询独立成节
 - qtclass/public.md：社会招生（C 端 / public）意图——三种业务模式并立、教学梯队从学员中生长（学生 → 学习委员 → 助教）、按投入方式分层管理、入口即筛选、以小班维持自持；由 context/qtclass/brochure/public.md 草稿 4-7 沉淀，注册进 `myst.yml` toc
