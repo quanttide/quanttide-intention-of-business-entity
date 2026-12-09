@@ -20,6 +20,7 @@
 - qtdata/product 新增「纠结已解：拆成数据配方」；qtdata/growth 补公测冷启动；qtconsult/index 从空壳补成入口页（解决方案标准化、从代笔到主张、市场验证）
 
 ### Removed
+- qtclass/：九篇意图正文全部清空，index.md 只留标题（用户裁决；正文在 git 历史）
 - qtconsult/project/self.md（自我客户）：验证自己已不需要，公测期主场是市场验证；toc 同步，咨询独立成节
 - qtclass/public.md：社会招生（C 端 / public）意图——三种业务模式并立、教学梯队从学员中生长（学生 → 学习委员 → 助教）、按投入方式分层管理、入口即筛选、以小班维持自持；由 context/qtclass/brochure/public.md 草稿 4-7 沉淀，注册进 `myst.yml` toc
 - qtclass/product.md：产品定位（AI 原生的产教融合众包生态）、目标用户、三级火箭功能架构（site/lite/studio）、AI 原生创新点——CEO办公室 2026-11-13 讨论定稿，注册进 `myst.yml` toc
