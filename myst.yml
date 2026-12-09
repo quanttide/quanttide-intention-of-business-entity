@@ -46,6 +46,8 @@ project:
         - file: qtclass/business.md
         - file: qtclass/public.md
         - file: qtclass/market.md
+        - file: qtclass/production-internship.md
+        - file: qtclass/vibe-coding.md
     - title: 量潮云
       children:
         - file: qtcloud/index.md
